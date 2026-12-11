@@ -3,7 +3,11 @@
 
 
 function reverseString(str) {
-    return str.split('').reverse().join('');
+    let result = '';
+    for (let i = str.length - 1 ; i >= 0 ; i--){
+        result += str[i];
+    }
+    return result;
 }
 /* to test the function, you can uncomment the following lines */
 // let reversedStr = prompt("Enter a string to reverse:");
